@@ -5,6 +5,7 @@ This project demonstrates an end-to-end Retrieval-Augmented Generation (RAG) pip
 
 
 🚀 Features
+
 📂 Document Upload: Upload text/PDF files, extract content, and split into chunks.
 
 🔎 Query API: Retrieve the most relevant chunks using semantic similarity.
