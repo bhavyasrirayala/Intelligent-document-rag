@@ -1,4 +1,5 @@
 Retrieval-Augmented Generation (RAG) with Spring Boot + Ollama
+
 This project demonstrates an end-to-end Retrieval-Augmented Generation (RAG) pipeline using Java + Spring Boot for backend APIs, Ollama (Gemma model) for text generation, and a simple vector storage for embeddings.
 
 🚀 Features
@@ -7,6 +8,7 @@ This project demonstrates an end-to-end Retrieval-Augmented Generation (RAG) pip
 💬 Ask API: Generate grounded answers by augmenting user queries with retrieved chunks.
 ⚡ Chunking Service: Sentence-based splitting with word boundary safety.
 🛡️ File Size Guard: Prevents uploads larger than 5 MB to avoid memory issues.
+
 🏗️ Architecture
 Upload → Extract text → Chunk → Generate embeddings → Store in vector DB
 Query → Embed question → Retrieve topN relevant chunks
